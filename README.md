@@ -1,6 +1,14 @@
 # HCU 3DGS Brush Explorer
 
-A lightweight 3D Gaussian Splatting fly-through viewer (brush scene, 50k-step training) built on [@manycore/aholo-viewer](https://www.npmjs.com/package/@manycore/aholo-viewer).
+A lightweight 3D Gaussian Splatting fly-through viewer (brush scene, 50k-step training, SOG-compressed) built on [@manycore/aholo-viewer](https://www.npmjs.com/package/@manycore/aholo-viewer).
+
+## Live demos
+
+| Scene | Detail | Live link |
+|-------|--------|-----------|
+| Brush 50k | Full detail (uncompressed, ~67 MB) | https://assamee123.github.io/HCU_3dgs_brush_hd/ |
+| Brush 50k | **Compressed (SOG, ~2 MB, faster)** | https://assamee123.github.io/HCU_3dgs_brush/ |
+| Lichtfeld | Compressed (SOG, ~6 MB) | https://assamee123.github.io/HCU_3dgs_explorer/ |
 
 ## Controls
 
